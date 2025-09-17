@@ -1,0 +1,46 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('../images/ilustração-de-parede-tijolos.webp');
+    color: #f00;
+}
+
+#menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    border-bottom: 5px solid #ffd700;
+    height: 90px;
+    width: 100vw;
+    background-color: #000;
+}
+
+#menu h2:nth-child(2) {
+    color: #fff;
+    text-align: center;
+    margin-top: 10px;
+}
+
+#panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.square {
+    border: 1px solid #000;
+    height: 150px;
+    width: 150px;
+    border-radius: 5px;
+    background-color: #84e9b7;
+}
+
+.enemy {
+    background-color: #84e9b7;
+    background-image: url('../images/Ralph-removebg-preview.png');
+    background-size: cover;
+}
